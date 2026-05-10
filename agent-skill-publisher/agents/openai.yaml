@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Skill Publisher"
+  short_description: "Publish and update agent skills from GitHub"
+  default_prompt: "Use $agent-skill-publisher to publish a skill repository and generate one-command install or update commands for Codex and related agent skill directories."
